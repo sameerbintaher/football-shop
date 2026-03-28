@@ -1,0 +1,11 @@
+# Vercel ignore file
+node_modules
+.git
+*.log
+.DS_Store
+uploads/*
+!uploads/.gitkeep
+.next/cache
+src/scripts
+*.md
+!README.md
